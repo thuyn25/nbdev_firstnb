@@ -1,0 +1,9 @@
+project:
+  output-dir: _docs
+
+website:
+  title: "nbdev_firstnb"
+  site-url: "https://thuyn25.github.io/nbdev_firstnb"
+  description: "Starting with nbdev"
+  repo-branch: main
+  repo-url: "https://github.com/thuyn25/nbdev_firstnb"

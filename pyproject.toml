@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbdev_firstnb"
+dynamic = ["version"]
+description = "Starting with nbdev"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "Apache-2.0"}
+authors = [{name = "thuyn25", email = "thuyn27@lsu.edu"}]
+keywords = ['nbdev']
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+]
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/thuyn25/nbdev_firstnb"
+Documentation = "https://thuyn25.github.io/nbdev_firstnb/"
+
+[project.entry-points.nbdev]
+nbdev_firstnb = "nbdev_firstnb._modidx:d"
+
+[tool.setuptools.dynamic]
+version = {attr = "nbdev_firstnb.__version__"}
+
+[tool.setuptools.packages.find]
+include = ["nbdev_firstnb"]
+
+[tool.nbdev]
